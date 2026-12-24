@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d1b"><meta name="description" content="LIFE HUB - Your World, One App">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>LIFE HUB</title>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark">L</span><div><b>LIFE HUB</b><small>Your World, One App</small></div></div><button class="round" aria-label="الإشعارات">♧</button></header>
+<main>
+<section class="welcome"><p class="eyebrow">مساحتك الرقمية</p><h1>كل عالمك، <em>بمكان واحد.</em></h1><p>اكتشف أفكاراً جديدة، شارك لحظاتك، وتواصل مع العالم.</p><div class="actions"><button class="primary" onclick="toast('أهلاً بك في LIFE HUB!')">ابدأ الآن</button><button class="secondary" onclick="document.querySelector('#feed').scrollIntoView({behavior:'smooth'})">استكشف</button></div></section>
+<section class="stories"><div class="section-title"><h2>القصص</h2><span>شاهد جديد المجتمع</span></div><div class="story-row"><div class="story add"><b>＋</b><small>قصتك</small></div><div class="story s1"><b>م</b><small>محمد</small></div><div class="story s2"><b>ر</b><small>ريم</small></div><div class="story s3"><b>أ</b><small>أحمد</small></div><div class="story s4"><b>ل</b><small>ليان</small></div></div></section>
+<section id="feed" class="feed"><div class="section-title"><h2>آخر المنشورات</h2><button class="link" onclick="toast('سيتم تفعيل النشر في التحديث القادم')">＋ منشور</button></div>
+<article class="post"><div class="user"><div class="avatar a1">م</div><div><b>محمد خالد</b><small>منذ 12 دقيقة · نابلس</small></div><span class="dots">•••</span></div><p>البدايات الصغيرة تصنع إنجازات كبيرة. ✨ شاركونا أهدافكم لهذا الأسبوع!</p><div class="post-art art1"><span>MAKE<br>IT<br>HAPPEN.</span></div><div class="post-actions"><button onclick="like(this)">♡ <span>128</span></button><button onclick="toast('ميزة التعليقات قريباً')">▢ 24</button><button onclick="toast('تم نسخ رابط تجريبي')">↗ مشاركة</button></div></article>
+<article class="post"><div class="user"><div class="avatar a2">ر</div><div><b>ريم عادل</b><small>منذ ساعة</small></div><span class="dots">•••</span></div><p>مساحة جديدة للأفكار والإبداع 💙</p><div class="post-art art2"><span>CREATE<br>YOUR<br>FUTURE</span></div><div class="post-actions"><button onclick="like(this)">♡ <span>86</span></button><button onclick="toast('ميزة التعليقات قريباً')">▢ 11</button><button onclick="toast('تم نسخ رابط تجريبي')">↗ مشاركة</button></div></article>
+</section>
+</main>
+<nav class="bottom"><button class="active" onclick="goTop()">⌂<small>الرئيسية</small></button><button onclick="toast('الاستكشاف قريباً')">⌕<small>استكشف</small></button><button class="create" onclick="toast('إنشاء منشور قريباً')">＋</button><button onclick="toast('الفيديوهات القصيرة قريباً')">▷<small>Reels</small></button><button onclick="toast('الملف الشخصي قريباً')">◉<small>حسابي</small></button></nav>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
